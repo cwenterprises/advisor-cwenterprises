@@ -1,0 +1,12 @@
+name = "advisor-cwenterprises"
+main = "src/index.js"
+compatibility_date = "2024-09-23"
+
+[[kv_namespaces]]
+binding = "EMPIRE_CONFIG"
+id = "c15df7a0225c46d1ab0f71bdf47df6ae"
+
+[[d1_databases]]
+binding = "MISSION_CONTROL_DB"
+database_name = "mc-data"
+database_id = "164d8437-1c17-4084-b041-6a0c03356b46"
